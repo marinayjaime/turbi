@@ -2,5 +2,6 @@
 ["2026-12-10","ALC","SCQ","13:15",null,null,null,1,["WI2132"],"A320","WI"],
 ["2026-12-10","ARN","PMI",null,null,"09:50",null,1,["SK1805"],"A20N","SK"],
 ["2026-12-10","PMI","ARN","10:40",null,null,null,1,["SK1806"],"A20N","SK"],
+["2026-12-10","PMI","VLC","22:30",null,null,null,1,["IB2406","VY5937"],"AT75","YW"],
 ["2026-12-10","SCQ","ALC",null,null,"12:25",null,1,["WI2131"],"A320","WI"]
 ]
