@@ -15,7 +15,10 @@
 ["2026-12-28","OPO","ALC",null,null,"10:45",null,1,["FR2028"],"B38M","FR"],
 ["2026-12-28","OPO","BCN",null,null,"09:20",null,1,["FR4586"],"B38M","FR"],
 ["2026-12-28","OPO","BCN",null,null,"11:25",null,1,["FR4546"],"738W","FR"],
+["2026-12-28","OPO","BCN",null,null,"19:05",null,1,["FR4584"],"B38M","FR"],
 ["2026-12-28","OPO","VLC",null,null,"15:15",null,1,["FR2646"],"B38M","FR"],
+["2026-12-28","OPO","VLC",null,null,"22:20",null,1,["FR1710"],"B38M","FR"],
 ["2026-12-28","VLC","LIS","13:20",null,null,null,1,["FR1769"],"738W","FR"],
-["2026-12-28","VLC","OPO","15:50",null,null,null,1,["FR2645"],"B38M","FR"]
+["2026-12-28","VLC","OPO","15:50",null,null,null,1,["FR2645"],"B38M","FR"],
+["2026-12-28","VLC","OPO","22:50",null,null,null,1,["FR1709"],"B38M","FR"]
 ]
